@@ -98,7 +98,7 @@ Want keyboard shortcuts? You can easily add your own:
 ## 🛠 Troubleshooting
 
 - If something doesn’t work, open Command Palette and run **“Dev Time Machine: Show Logs”**  
-- Copy the logs and report the issue on the [GitHub Issues page](https://github.com/nawaz-dev/dev-time-machine/issues).
+- Copy the logs and report the issue on the [GitHub Issues page](https://github.com/farhann1/dev-time-machine-public/issues).
 
 ## 📄 **License**
 
